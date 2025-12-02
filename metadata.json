@@ -1,0 +1,5 @@
+{
+  "name": "Warzone",
+  "description": "A top-down grid-based tactical combat simulation featuring advanced squad AI, pathfinding, and dynamic radio chatter.",
+  "requestFramePermissions": []
+}
